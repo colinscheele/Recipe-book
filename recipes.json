@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lemon-pasta",
+    "title": "Lemon Garlic Pasta",
+    "category": "Dinner",
+    "description": "Bright, buttery and on the table in 25 minutes.",
+    "minutes": 25,
+    "servings": 2,
+    "photo": "lemon-pasta",
+    "ingredients": ["8 oz spaghetti", "3 tablespoons butter", "3 garlic cloves, minced", "1 lemon, zested and juiced", "½ cup grated Parmesan", "Salt and black pepper", "Fresh basil, to finish"],
+    "directions": ["Cook the spaghetti in salted water until al dente. Reserve a cup of pasta water before draining.", "Melt the butter in a skillet over medium-low heat. Add the garlic and cook until fragrant, about 30 seconds.", "Toss in the spaghetti, lemon zest and juice, Parmesan and a splash of pasta water. Toss until the sauce coats the noodles.", "Season to taste and finish with fresh basil."],
+    "notes": "Add the pasta water a little at a time until the sauce is glossy."
+  },
+  {
+    "id": "blueberry-pancakes",
+    "title": "Blueberry Pancakes",
+    "category": "Breakfast",
+    "description": "Fluffy pancakes with juicy blueberries and maple syrup.",
+    "minutes": 20,
+    "servings": 3,
+    "photo": "blueberry-pancakes",
+    "ingredients": ["1 cup all-purpose flour", "2 teaspoons baking powder", "1 tablespoon sugar", "¼ teaspoon salt", "¾ cup milk", "1 egg", "2 tablespoons melted butter", "¾ cup blueberries", "Maple syrup, to serve"],
+    "directions": ["Whisk together the flour, baking powder, sugar and salt.", "Whisk the milk, egg and melted butter in a separate bowl. Stir into the dry ingredients just until combined, then fold in the blueberries.", "Pour ¼-cup portions onto a lightly greased skillet over medium heat. Flip when bubbles appear and cook until golden.", "Serve warm with maple syrup."],
+    "notes": "Frozen blueberries can go straight into the batter."
+  },
+  {
+    "id": "avocado-toast",
+    "title": "Avocado Toast",
+    "category": "Lunch",
+    "description": "Creamy avocado, crunchy sourdough and a squeeze of lemon.",
+    "minutes": 10,
+    "servings": 2,
+    "photo": "avocado-toast",
+    "ingredients": ["2 slices sourdough", "1 ripe avocado", "2 teaspoons lemon juice", "Salt and black pepper", "Chili flakes, to taste"],
+    "directions": ["Toast the sourdough until crisp.", "Mash the avocado with lemon juice, salt and pepper.", "Spread over the toast and sprinkle with chili flakes."],
+    "notes": ""
+  },
+  {
+    "id": "tomato-soup",
+    "title": "Roasted Tomato Soup",
+    "category": "Dinner",
+    "description": "Sweet roasted tomatoes blended with garlic and basil.",
+    "minutes": 45,
+    "servings": 4,
+    "photo": "tomato-soup",
+    "ingredients": ["2 lb ripe tomatoes, halved", "1 small onion, quartered", "4 garlic cloves, peeled", "2 tablespoons olive oil", "2 cups vegetable stock", "¼ cup fresh basil", "Salt and black pepper"],
+    "directions": ["Heat the oven to 425°F (220°C). Toss the tomatoes, onion and garlic with olive oil and a pinch of salt.", "Roast on a sheet pan until soft and lightly browned, about 30 minutes.", "Transfer to a pot with the stock and basil. Simmer for 5 minutes, then blend carefully with an immersion blender.", "Season to taste and serve warm."],
+    "notes": ""
+  },
+  {
+    "id": "chocolate-cookies",
+    "title": "Chocolate Chip Cookies",
+    "category": "Dessert",
+    "description": "Golden edges, soft centers and plenty of chocolate.",
+    "minutes": 30,
+    "servings": 12,
+    "photo": "chocolate-cookies",
+    "ingredients": ["½ cup softened butter", "½ cup packed brown sugar", "¼ cup granulated sugar", "1 egg", "1 teaspoon vanilla extract", "1¼ cups all-purpose flour", "½ teaspoon baking soda", "½ teaspoon salt", "¾ cup chocolate chips"],
+    "directions": ["Heat the oven to 350°F (175°C) and line a sheet pan with parchment.", "Beat the butter and sugars until creamy. Mix in the egg and vanilla.", "Stir in the flour, baking soda and salt, then fold in the chocolate chips.", "Scoop into 12 balls with space between them. Bake for 10–12 minutes, until the edges are lightly golden. Cool on the tray for 5 minutes."],
+    "notes": ""
+  },
+  {
+    "id": "cucumber-salad",
+    "title": "Cucumber Herb Salad",
+    "category": "Sides",
+    "description": "Crisp cucumbers with fresh herbs and a lemon dressing.",
+    "minutes": 15,
+    "servings": 4,
+    "photo": "cucumber-salad",
+    "ingredients": ["2 English cucumbers", "¼ small red onion", "¼ cup fresh dill and parsley", "2 tablespoons extra-virgin olive oil", "1 tablespoon lemon juice", "Salt and black pepper"],
+    "directions": ["Thinly slice the cucumbers and onion. Chop the herbs.", "Whisk together the olive oil, lemon juice, salt and pepper.", "Toss everything together right before serving."],
+    "notes": ""
+  }
+]

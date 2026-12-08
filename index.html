@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7ef">
+  <title>The Recipe Book</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">♨</span><span>The Recipe Book<small>MY KITCHEN COLLECTION</small></span></a>
+      <button class="button primary" id="add">＋ Add recipe</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">✦ &nbsp; FROM THE RECIPE BOOK</p>
+        <h1 id="hero-title">Lemon Garlic<br>Pasta</h1>
+        <p id="hero-description">Bright, buttery and on the table in 25 minutes.</p>
+        <button class="button light" id="feature">View recipe <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="hero-photo" id="hero-photo" role="img" aria-label="Lemon garlic pasta"></div>
+    </section>
+    <section class="collection" aria-labelledby="collection-title">
+      <div class="collection-head">
+        <div><p class="eyebrow">THE COLLECTION</p><h2 id="collection-title">All recipes</h2></div>
+        <label class="search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4 4"/></svg><input id="search" type="search" aria-label="Search recipes" placeholder="Search recipes…"></label>
+      </div>
+      <div class="collection-filter">
+        <div id="filters" class="filters" aria-label="Recipe categories"></div>
+        <span id="count" aria-live="polite"></span>
+      </div>
+      <div id="cards" class="cards"></div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>The Recipe Book</span>
+    <button class="text-button" id="export">Download recipes for GitHub ↓</button>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="modal">
+      <div class="modal-top"><p id="detail-category" class="eyebrow"></p><button class="close" data-close="detail" aria-label="Close recipe">×</button></div>
+      <h2 id="detail-title"></h2>
+      <p id="detail-description"></p>
+      <div id="detail-meta" class="meta"></div>
+      <h3>Ingredients</h3>
+      <ul id="ingredients" class="ingredients"></ul>
+      <h3>Directions</h3>
+      <ol id="directions" class="directions"></ol>
+      <div id="notes"></div>
+      <button class="button primary" id="edit">Edit recipe</button>
+    </div>
+  </dialog>
+
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="recipe-form" class="modal">
+      <div class="modal-top"><h2 id="editor-title">Add recipe</h2><button type="button" class="close" data-close="editor" aria-label="Close editor">×</button></div>
+      <label>Recipe name<input name="title" required maxlength="100"></label>
+      <label>Description<textarea name="description" rows="2" maxlength="300"></textarea></label>
+      <div class="form-row">
+        <label>Category<select name="category"></select></label>
+        <label>Minutes<input name="minutes" type="number" min="1" max="9999"></label>
+        <label>Servings<input name="servings" type="number" min="1" max="999"></label>
+      </div>
+      <label>Ingredients <small>One ingredient per line</small><textarea name="ingredients" rows="4" required></textarea></label>
+      <label>Directions <small>One step per line</small><textarea name="directions" rows="4" required></textarea></label>
+      <label>Notes<textarea name="notes" rows="2"></textarea></label>
+      <p id="form-error" role="alert" hidden></p>
+      <div class="form-actions"><button type="button" class="button outline" data-close="editor">Cancel</button><button class="button primary">Save recipe</button></div>
+    </form>
+  </dialog>
+  <div id="status" class="toast" role="status"></div>
+</body>
+</html>
