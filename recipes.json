@@ -28,7 +28,14 @@
       "Steamed rice, for serving",
       "Fresh cilantro, for garnish"
     ],
-    "directions": [],
+    "directions": [
+      "Mix the yogurt, curry powder, and kosher salt. Toss with the chicken, cover, and refrigerate for at least 30 minutes or up to overnight.",
+      "Heat 2 tablespoons of the vegetable oil in a wide skillet over medium-high heat. Shake off excess marinade and brown the chicken in batches. Transfer it to a plate. Discard the leftover marinade.",
+      "Reduce the heat to medium. Add the remaining 2 tablespoons of oil and cook the onion until soft and lightly golden, about 6–8 minutes. Stir in the ginger and garlic and cook for another minute.",
+      "Stir in the paprika, cumin, and allspice for about 30 seconds. Add the crushed tomatoes and water, scrape up the browned bits, and simmer for 10–15 minutes. For a smoother sauce, blend it with an immersion blender before adding the chicken.",
+      "Stir in the cream and return the chicken and any juices to the skillet. Simmer gently until the chicken reaches 165°F (74°C). Take the skillet off the heat, stir in the butter, then taste and adjust the salt and pepper.",
+      "Serve over steamed rice and garnish with cilantro."
+    ],
     "notes": "",
     "photo": "butter-chicken"
   },
@@ -41,9 +48,9 @@
     "servings": null,
     "ingredients": [
       "[Sauce]",
-      "⅓ cup (192g) gochujang",
-      "½ cup (90mL) honey",
-      "½ cup (80mL) dark soy sauce, or regular soy sauce",
+      "192 g gochujang (about ⅔ cup, depending on the brand)",
+      "90 mL honey (about ⅜ cup or 6 Tbsp)",
+      "80 mL dark soy sauce (about ⅓ cup), or regular soy sauce",
       "2 Tbsp (30mL) white distilled vinegar",
       "½ cup (120g) ketchup",
       "2 Tbsp garlic, finely minced",
@@ -58,7 +65,7 @@
       "[Wet Batter]",
       "⅓ cup (50g) dry dredge",
       "1.5 tsp (5g) baking powder",
-      "⅔ cup (180mL) cold water, plus more to adjust consistency if needed",
+      "180 mL cold water (about ¾ cup), plus more to adjust consistency if needed",
       "[Chicken]",
       "6 boneless, skinless chicken thighs, about 2 lbs (908g), cut into bite-sized pieces",
       "1.5 tsp (5g) kosher salt",
@@ -70,7 +77,15 @@
       "3 green onions, thinly sliced, for garnish",
       "2–3 quarts (1.9–2.8L) canola or peanut oil, for frying"
     ],
-    "directions": [],
+    "directions": [
+      "Stir together the gochujang, honey, soy sauce, vinegar, ketchup, and minced garlic in a small saucepan. Bring to a gentle simmer, stir for 2–3 minutes, then take it off the heat.",
+      "Toss the chicken with the salt, sugar, MSG, black pepper, and grated ginger. Let it rest in the refrigerator while you prepare the coatings.",
+      "Whisk together all the dry dredge ingredients. Scoop out 50 g (about ⅓ cup) into a separate bowl and whisk it with the baking powder and cold water. Add more water a little at a time if needed to make a thin batter.",
+      "Dip each piece of chicken in the wet batter, let the excess drip off, then coat it in the remaining dry dredge. Shake off any loose flour.",
+      "Heat the oil to 325°F (163°C) in a heavy pot filled no more than halfway. Using tongs, fry the chicken in small batches until the coating is set and lightly golden and the thickest pieces reach 165°F (74°C). Transfer to a wire rack and let the oil return to temperature between batches.",
+      "Once all the chicken has had its first fry, raise the oil to 375°F (190°C). Fry again in small batches for 1–2 minutes, until deep golden and crisp. Drain on the rack.",
+      "Toss with enough warm gochujang sauce to coat just before serving. Garnish with toasted sesame seeds and sliced green onions."
+    ],
     "notes": "",
     "photo": "korean-fried-chicken"
   }
