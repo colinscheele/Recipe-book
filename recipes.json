@@ -90,5 +90,32 @@
     "notes": "Estimated nutrition per serving (¼ of the recipe)\nCalories 730 · Protein 55 g\nTotal fat 20 g · Saturated fat 3 g\nTotal carbohydrates 80 g · Dietary fiber 2 g · Total sugars 23 g\nCholesterol 165 mg · Sodium 2,500 mg\n\nEstimate assumes about half the prepared sauce and half the dry dredge (including the portion used for the wet batter) end up on the chicken, with about 4 tablespoons of frying oil absorbed across the whole batch. Actual values vary with coating, oil absorption, and the brands of soy sauce and gochujang.",
     "photo": "korean-fried-chicken",
     "servingWeightGrams": 300
+  },
+  {
+    "id": "chili",
+    "title": "Chili",
+    "category": "Dinner",
+    "description": "Chili beans, kidney beans, and Ro-Tel with your choice of ground beef or turkey.",
+    "minutes": null,
+    "servings": null,
+    "ingredients": [
+      "1 large can chili beans",
+      "1 can kidney beans",
+      "1 can Ro-Tel",
+      "1 lb ground beef or turkey",
+      "4 cloves garlic",
+      "1 sweet or yellow onion",
+      "6 oz tomato paste",
+      "1 tsp cumin",
+      "1 Tbsp garlic powder",
+      "1 tsp cayenne",
+      "1 tsp paprika",
+      "1 tsp oregano",
+      "1 tsp cinnamon",
+      "½ tsp sugar",
+      "3 Tbsp chili powder"
+    ],
+    "directions": [],
+    "notes": ""
   }
 ]
