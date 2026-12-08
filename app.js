@@ -88,6 +88,8 @@ function recipeCard(recipe) {
   return card;
 }
 
+const ingredientHeading = /^\[([^\[\]]+)\]$/;
+
 function showRecipe(id) {
   const recipe = recipes().find((item) => item.id === id);
   if (!recipe) return;
@@ -101,6 +103,11 @@ function showRecipe(id) {
   byId("detail-meta").replaceChildren(...info);
   byId("ingredients").replaceChildren(...recipe.ingredients.map((ingredient) => {
     const row = element("li");
+    const heading = ingredient.match(ingredientHeading);
+    if (heading) {
+      row.append(element("h4", heading[1]));
+      return row;
+    }
     const label = element("label");
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
@@ -108,6 +115,8 @@ function showRecipe(id) {
     row.append(label);
     return row;
   }));
+  byId("directions-heading").hidden = !recipe.directions.length;
+  byId("directions").hidden = !recipe.directions.length;
   byId("directions").replaceChildren(...recipe.directions.map((step) => element("li", step)));
   byId("notes").replaceChildren();
   if (recipe.notes) byId("notes").append(element("h3", "Notes"), element("p", recipe.notes));
@@ -169,8 +178,8 @@ form.onsubmit = (event) => {
   };
   if (previous?.photo) recipe.photo = previous.photo;
   const error = byId("form-error");
-  if (!recipe.title || !recipe.ingredients.length || !recipe.directions.length) {
-    error.textContent = "Enter a recipe name, at least one ingredient and at least one direction.";
+  if (!recipe.title || !recipe.ingredients.some((item) => !ingredientHeading.test(item))) {
+    error.textContent = "Enter a recipe name and at least one ingredient.";
     error.hidden = false;
     return;
   }

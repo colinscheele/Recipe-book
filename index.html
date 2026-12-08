@@ -16,14 +16,14 @@
     </div>
   </header>
   <main class="wrap">
-    <section class="hero" id="hero" aria-labelledby="hero-title">
+    <section class="hero" id="hero" hidden aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">✦ &nbsp; FROM THE RECIPE BOOK</p>
-        <h1 id="hero-title">Lemon Garlic<br>Pasta</h1>
-        <p id="hero-description">Bright, buttery and on the table in 25 minutes.</p>
+        <h1 id="hero-title"></h1>
+        <p id="hero-description"></p>
         <button class="button light" id="feature">View recipe <span aria-hidden="true">↗</span></button>
       </div>
-      <div class="hero-photo" id="hero-photo" role="img" aria-label="Lemon garlic pasta"></div>
+      <div class="hero-photo" id="hero-photo" role="img" ></div>
     </section>
     <section class="collection" aria-labelledby="collection-title">
       <div class="collection-head">
@@ -50,7 +50,7 @@
       <div id="detail-meta" class="meta"></div>
       <h3>Ingredients</h3>
       <ul id="ingredients" class="ingredients"></ul>
-      <h3>Directions</h3>
+      <h3 id="directions-heading">Directions</h3>
       <ol id="directions" class="directions"></ol>
       <div id="notes"></div>
       <button class="button primary" id="edit">Edit recipe</button>
@@ -67,8 +67,8 @@
         <label>Minutes<input name="minutes" type="number" min="1" max="9999"></label>
         <label>Servings<input name="servings" type="number" min="1" max="999"></label>
       </div>
-      <label>Ingredients <small>One ingredient per line</small><textarea name="ingredients" rows="4" required></textarea></label>
-      <label>Directions <small>One step per line</small><textarea name="directions" rows="4" required></textarea></label>
+      <label>Ingredients <small>One ingredient per line. Use [Section name] for a group.</small><textarea name="ingredients" rows="4" required></textarea></label>
+      <label>Directions <small>Optional, one step per line</small><textarea name="directions" rows="4"></textarea></label>
       <label>Notes<textarea name="notes" rows="2"></textarea></label>
       <p id="form-error" role="alert" hidden></p>
       <div class="form-actions"><button type="button" class="button outline" data-close="editor">Cancel</button><button class="button primary">Save recipe</button></div>
