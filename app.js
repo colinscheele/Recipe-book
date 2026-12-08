@@ -20,9 +20,26 @@ function element(tag, content = "", className = "") {
   return node;
 }
 
+function hasChickenBreastUpdate(recipe) {
+  return ["butter-chicken", "korean-fried-chicken"].includes(recipe?.id)
+    && recipe.notes.startsWith("Estimated nutrition per serving");
+}
+
 function recipes() {
   const collection = new Map(published.map((recipe) => [recipe.id, recipe]));
-  for (const recipe of edits) collection.set(recipe.id, recipe);
+  for (const { includesChickenBreastUpdate, ...recipe } of edits) {
+    const shared = collection.get(recipe.id);
+    if (!includesChickenBreastUpdate && hasChickenBreastUpdate(shared)) {
+      recipe.ingredients = recipe.ingredients.map((item) => item.replace(/chicken thighs/gi, "chicken breast"));
+      recipe.description = recipe.description.replace(/chicken thighs/gi, "chicken breast");
+      recipe.servings ??= shared.servings;
+      if (!recipe.directions.length) recipe.directions = shared.directions;
+      if (!recipe.notes.includes(shared.notes)) {
+        recipe.notes = [recipe.notes, shared.notes].filter(Boolean).join("\n\n");
+      }
+    }
+    collection.set(recipe.id, recipe);
+  }
   return Array.from(collection.values());
 }
 
@@ -184,7 +201,9 @@ form.onsubmit = (event) => {
     return;
   }
 
-  const updated = [...edits.filter((item) => item.id !== recipe.id), recipe];
+  const shared = published.find((item) => item.id === recipe.id);
+  const saved = { ...recipe, includesChickenBreastUpdate: hasChickenBreastUpdate(shared) };
+  const updated = [...edits.filter((item) => item.id !== recipe.id), saved];
   try {
     localStorage.setItem(storageKey, JSON.stringify(updated));
   } catch {
@@ -229,7 +248,7 @@ window.addEventListener("storage", (event) => {
 
 readEdits();
 try {
-  const response = await fetch("./recipes.json");
+  const response = await fetch("./recipes.json", { cache: "no-cache" });
   if (!response.ok) throw new Error("Could not load recipes");
   published = await response.json();
 } catch {
