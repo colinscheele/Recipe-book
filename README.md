@@ -1,4 +1,4 @@
-# The Recipe Book
+# Colin’s Cook Book
 
 A static recipe collection for GitHub Pages. Browse and search recipes, open their ingredients and directions, and add or edit recipes in the browser.
 

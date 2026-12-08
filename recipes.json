@@ -37,7 +37,8 @@
       "Serve over steamed rice and garnish with cilantro."
     ],
     "notes": "Estimated nutrition per serving (¼ of the recipe, without rice)\nCalories 640 · Protein 43 g\nTotal fat 45 g · Saturated fat 19 g\nTotal carbohydrates 15 g · Dietary fiber 3 g · Total sugars 8 g\nCholesterol 210 mg · Sodium 600 mg\n\nEstimate includes the curry sauce and assumes about one-quarter of the yogurt marinade stays on the chicken. Sodium varies with the crushed tomatoes and any salt added to taste.",
-    "photo": "butter-chicken"
+    "photo": "butter-chicken",
+    "servingWeightGrams": 335
   },
   {
     "id": "korean-fried-chicken",
@@ -87,6 +88,7 @@
       "Toss with enough warm gochujang sauce to coat just before serving. Garnish with toasted sesame seeds and sliced green onions."
     ],
     "notes": "Estimated nutrition per serving (¼ of the recipe)\nCalories 730 · Protein 55 g\nTotal fat 20 g · Saturated fat 3 g\nTotal carbohydrates 80 g · Dietary fiber 2 g · Total sugars 23 g\nCholesterol 165 mg · Sodium 2,500 mg\n\nEstimate assumes about half the prepared sauce and half the dry dredge (including the portion used for the wet batter) end up on the chicken, with about 4 tablespoons of frying oil absorbed across the whole batch. Actual values vary with coating, oil absorption, and the brands of soy sauce and gochujang.",
-    "photo": "korean-fried-chicken"
+    "photo": "korean-fried-chicken",
+    "servingWeightGrams": 300
   }
 ]

@@ -38,6 +38,7 @@ function recipes() {
         recipe.notes = [recipe.notes, shared.notes].filter(Boolean).join("\n\n");
       }
     }
+    recipe.servingWeightGrams ??= shared?.servingWeightGrams;
     collection.set(recipe.id, recipe);
   }
   return Array.from(collection.values());
@@ -136,7 +137,13 @@ function showRecipe(id) {
   byId("directions").hidden = !recipe.directions.length;
   byId("directions").replaceChildren(...recipe.directions.map((step) => element("li", step)));
   byId("notes").replaceChildren();
-  if (recipe.notes) byId("notes").append(element("h3", "Notes"), element("p", recipe.notes));
+  if (recipe.notes) {
+    const servingSize = `Serving size: about ${recipe.servingWeightGrams} g cooked`;
+    const notes = recipe.servingWeightGrams
+      ? recipe.notes.replace(/^Estimated nutrition per serving.*$/m, (heading) => `${heading}\n${servingSize}`)
+      : recipe.notes;
+    byId("notes").append(element("h3", "Notes"), element("p", notes));
+  }
   if (!detail.open) detail.showModal();
   detail.scrollTop = 0;
 }
@@ -194,6 +201,7 @@ form.onsubmit = (event) => {
     notes: text("notes"),
   };
   if (previous?.photo) recipe.photo = previous.photo;
+  if (previous?.servingWeightGrams) recipe.servingWeightGrams = previous.servingWeightGrams;
   const error = byId("form-error");
   if (!recipe.title || !recipe.ingredients.some((item) => !ingredientHeading.test(item))) {
     error.textContent = "Enter a recipe name and at least one ingredient.";
