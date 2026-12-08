@@ -96,8 +96,8 @@
     "title": "Chili",
     "category": "Dinner",
     "description": "Chili beans, kidney beans, and Ro-Tel with your choice of ground beef or turkey.",
-    "minutes": null,
-    "servings": null,
+    "minutes": 45,
+    "servings": 6,
     "ingredients": [
       "1 large can chili beans",
       "1 can kidney beans",
@@ -115,7 +115,14 @@
       "½ tsp sugar",
       "3 Tbsp chili powder"
     ],
-    "directions": [],
-    "notes": ""
+    "directions": [
+      "Dice the onion and mince the garlic. Drain and rinse the kidney beans. Keep the liquid from the chili beans and Ro-Tel.",
+      "Heat a large pot over medium-high heat. Add the ground beef or turkey and onion. Break up the meat with a spoon and cook for 6–8 minutes, until the onion softens and the meat is browned. Ground beef should reach 160°F (71°C) and ground turkey should reach 165°F (74°C). Drain any excess fat.",
+      "Stir in the garlic, tomato paste, cumin, garlic powder, cayenne, paprika, oregano, cinnamon, and chili powder. Cook for 1–2 minutes, stirring frequently, until fragrant.",
+      "Stir in the chili beans with their sauce, the drained kidney beans, the Ro-Tel with its juices, and the sugar. Add up to ½ cup water as needed to loosen the chili, scraping up any browned bits.",
+      "Bring to a gentle boil, then reduce the heat and simmer uncovered for 25–30 minutes, stirring occasionally. Add a splash of water if it gets thicker than you like. Divide into 6 servings."
+    ],
+    "notes": "Estimated nutrition per serving (⅙ of the recipe, without toppings)\n\nWith 90% lean ground beef\nCalories 340 · Protein 24 g · Total fat 9 g · Saturated fat 3 g\nTotal carbohydrates 42 g · Dietary fiber 13 g · Total sugars 8 g\nCholesterol 50 mg · Sodium 850 mg\n\nWith 93% lean ground turkey\nCalories 320 · Protein 24 g · Total fat 7 g · Saturated fat 2 g\nTotal carbohydrates 42 g · Dietary fiber 13 g · Total sugars 8 g\nCholesterol 60 mg · Sodium 850 mg\n\nEstimates assume a 27 oz (765 g) can of chili beans, a 15 oz (425 g) can of kidney beans drained and rinsed, and a 10 oz (283 g) can of Ro-Tel. Brands, meat leanness, and how much water cooks off affect the nutrition and serving weight.",
+    "servingWeightGrams": 300
   }
 ]
