@@ -5,13 +5,13 @@
     "category": "Dinner",
     "description": "Yogurt-marinated chicken in a creamy tomato curry, served with steamed rice.",
     "minutes": null,
-    "servings": null,
+    "servings": 4,
     "ingredients": [
       "[Chicken Marinade]",
       "1 cup (240g) full-fat yogurt",
       "1 Tbsp (15g) curry powder",
       "1 Tbsp (15g) kosher salt",
-      "1.5 lbs (680g) boneless, skinless chicken thighs, cut into even 1-inch (2.5cm) pieces",
+      "1.5 lbs (680g) boneless, skinless chicken breast, cut into even 1-inch (2.5cm) pieces",
       "[Butter Chicken Curry]",
       "4 Tbsp (60g) vegetable oil, divided, plus extra if needed",
       "1 yellow onion, diced",
@@ -36,16 +36,16 @@
       "Stir in the cream and return the chicken and any juices to the skillet. Simmer gently until the chicken reaches 165°F (74°C). Take the skillet off the heat, stir in the butter, then taste and adjust the salt and pepper.",
       "Serve over steamed rice and garnish with cilantro."
     ],
-    "notes": "",
+    "notes": "Estimated nutrition per serving (¼ of the recipe, without rice)\nCalories 640 · Protein 43 g\nTotal fat 45 g · Saturated fat 19 g\nTotal carbohydrates 15 g · Dietary fiber 3 g · Total sugars 8 g\nCholesterol 210 mg · Sodium 600 mg\n\nEstimate includes the curry sauce and assumes about one-quarter of the yogurt marinade stays on the chicken. Sodium varies with the crushed tomatoes and any salt added to taste.",
     "photo": "butter-chicken"
   },
   {
     "id": "korean-fried-chicken",
     "title": "Korean Fried Chicken",
     "category": "Dinner",
-    "description": "Bite-sized chicken thighs with gochujang sauce, toasted sesame seeds and green onions.",
+    "description": "Bite-sized chicken breast with gochujang sauce, toasted sesame seeds and green onions.",
     "minutes": null,
-    "servings": null,
+    "servings": 4,
     "ingredients": [
       "[Sauce]",
       "192 g gochujang (about ⅔ cup, depending on the brand)",
@@ -67,7 +67,7 @@
       "1.5 tsp (5g) baking powder",
       "180 mL cold water (about ¾ cup), plus more to adjust consistency if needed",
       "[Chicken]",
-      "6 boneless, skinless chicken thighs, about 2 lbs (908g), cut into bite-sized pieces",
+      "2 lbs (908 g) boneless, skinless chicken breast, cut into bite-sized pieces",
       "1.5 tsp (5g) kosher salt",
       "½ tsp (2g) granulated sugar",
       "½ tsp (2g) MSG",
@@ -86,7 +86,7 @@
       "Once all the chicken has had its first fry, raise the oil to 375°F (190°C). Fry again in small batches for 1–2 minutes, until deep golden and crisp. Drain on the rack.",
       "Toss with enough warm gochujang sauce to coat just before serving. Garnish with toasted sesame seeds and sliced green onions."
     ],
-    "notes": "",
+    "notes": "Estimated nutrition per serving (¼ of the recipe)\nCalories 730 · Protein 55 g\nTotal fat 20 g · Saturated fat 3 g\nTotal carbohydrates 80 g · Dietary fiber 2 g · Total sugars 23 g\nCholesterol 165 mg · Sodium 2,500 mg\n\nEstimate assumes about half the prepared sauce and half the dry dredge (including the portion used for the wet batter) end up on the chicken, with about 4 tablespoons of frying oil absorbed across the whole batch. Actual values vary with coating, oil absorption, and the brands of soy sauce and gochujang.",
     "photo": "korean-fried-chicken"
   }
 ]
